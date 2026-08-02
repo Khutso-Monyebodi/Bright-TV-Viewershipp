@@ -1,2 +1,2 @@
-# Bright-Coffee-Shop-
-Project to analyse the sales and productivity of the Bright Coffee Shop
+# Bright-TV-Viewership Analysis
+Project to analyse the viewership of Bright TV
